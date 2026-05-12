@@ -1,0 +1,39 @@
+.achievements {
+  padding: 100px 60px;
+}
+
+.achievements-title {
+  font-family: var(--font-heading);
+  font-size: 42px;
+  font-weight: 700;
+  margin-bottom: 60px;
+}
+
+.achievements-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.achievement-item {
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  gap: 40px;
+  padding: 28px 0;
+  border-bottom: 1px solid rgba(255,255,255,0.06);
+  align-items: start;
+}
+
+.achievement-year {
+  font-family: var(--font-heading);
+  font-size: 13px;
+  color: var(--accent-green);
+  letter-spacing: 1px;
+  padding-top: 2px;
+}
+
+.achievement-text {
+  font-size: 15px;
+  color: var(--text-secondary);
+  line-height: 1.7;
+}
